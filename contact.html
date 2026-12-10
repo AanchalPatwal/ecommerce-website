@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <title>Ecommerce Website</title>
+</head>
+<body>  
+  <div id="root"></div>      
+
+  <!-- -------------------Header section start------------------------ -->
+  <header class="section-navbar">
+    <section class="top_txt"> 
+      <div class="head-container">
+        <div class="head-txt">
+          <p>Free shipping, 30-days return or refund guarantee.</p>
+        </div>
+        <div class="searchBox">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" class="nav_search_bar" placeholder="Search for products,brand and more">
+        </div>
+        <div class="sign_in_up">
+          <a href="#">SIGN IN</a>
+          <a href="#">SIGN UP</a>
+        </div>
+      </div>
+    </section>
+    <div class="container">
+      <div class="navbar-brand">
+        <a href="index.html">
+          <img src="/flipkartNavLogo" alt="flipkartNavLogo-ecommerce-logo" class="logo" width="20%" height="auto">
+        </a>
+      </div>
+      <nav class="navbar">
+        <ul>
+          <li class="nav_item">
+            <a href="/" class="nav_link">Home</a>
+          </li>
+          <li class="nav_item">
+            <a href="about.html" class="nav_link">About</a>
+          </li>
+          <li class="nav_item">
+            <a href="products.html" class="nav_link">Products</a>
+          </li>
+          <li class="nav_item">
+            <a href="contact.html" class="nav_link">Contact</a>
+          </li>
+          <li class="nav_item">
+            <a href="addToCart.html" class="nav_link add_to_cart_btn"
+              id="cartValue"
+            >
+              <i class="fa-solid fa-cart-shopping">0</i>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- --------------------Header section end------------------------- -->
+
+
+  <!-- ----------start footer section----------- --> 
+  <footer class="section-footer">
+    <div class="footer-container container">
+      <div class="content_1">
+        <img src="/flipkartNavLogo" alt="logo"/>
+        <p>
+          Welcome to our e-commerce website, where we offer a wide range of products to cater to your needs. From fashion and electronics to home essentials, we have it all. Our user-friendly interface and secure payment options ensure a seamless shopping experience. Explore our collection and enjoy the convenience of online shopping with us.
+        </p>
+        <img src="https://i.postimg.cc/Nj9dgJ98/cards.png" alt="cards" />
+      </div>
+      <div class="content_2">
+        <h4>SHOPPING</h4>
+        <a href="#">Computer Store</a>
+        <a href="#">Laptop Store</a>
+        <a href="#">Accessories</a>
+        <a href="#">Sales & Discounts</a>
+      </div>
+      <div class="content_3">
+        <h4>Experience</h4>
+        <a href="./contact.html">Contact Us</a>
+        <a href="" target="_blank">Payment Method</a>
+        <a href="" target="_blank">Delivery</a>
+        <a href="" target="_blank">Return and Exchange</a>
+      </div>
+      <div class="content_4">
+        <h4>NewsLetter</h4>
+        <p>Be the first to know about our latest updates and offers!</p>
+        <div class="f-mail">
+          <i class="fa-duotone fa-solid fa-envelope"></i>
+          <input type="email" placeholder="Your Email"/>
+        </div>
+        <hr>
+      </div>
+      <div class="f-design-txt">
+        <p>Design and Developed by Aanchal Patwal</p>
+      </div>
+    </div>
+  </footer>
+  <!-- -------------End Footer Section--------------- -->
+
+  <script type="module" src="/src/main.jsx"></script>
+
+</body>
+</html>

@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "name": "hp Ryzen Laptop",
+        "category": "Computers",
+        "brand": "HP",
+        "price": 999.99,
+        "stock": 50,
+        "description": "Powerful laptop with a quad -core i7 processor, 8GB RAM, 256GB SSD, and a 14-inch FHD display.",
+        "image": "/api/imag/HP laptop.webp"
+    },
+    {
+        "id": 2,
+        "name": "Redmi Smartphone",
+        "category": "Mobiles",
+        "brand": "Redmi",
+        "price": 1499.99,
+        "stock": 150,
+        "description": "Feature rich smartphone with a 6.2-inch srceen, 12MP dual camera, 128GB storage, and a 4000mAh battery.",
+        "image": "/api/imag/Mobile.webp"
+    },
+    {
+        "id": 3,
+        "name": "Boat Wireless Headphones",
+        "category": "Audio",
+        "brand": "Boat",
+        "price": 899.99,
+        "stock": 100,
+        "description": "High quality wireless headphones with over-ear design, 20 hours of battery life, and a sleek black colour.",
+        "image": "/api/imag/head phone.webp"
+    },
+    {
+        "id": 4,
+        "name": "Women Hand Bag",
+        "category": "Fashion",
+        "brand": "Zara",
+        "price": 249.99,
+        "stock": 50,
+        "description": "Sling bag, perfect touch with perfect match.",
+        "image": "/api/imag/womenHandBag.webp"
+    },
+    {
+        "id": 5,
+        "name": "Shoes",
+        "category": "Shoes",
+        "brand": "Puma",
+        "price": 2499.99,
+        "stock": 200,
+        "description": "Comfortable shoes for your office, park, sports and running.",
+        "image": "/api/imag/shoes.webp"
+    },
+    {
+        "id": 6,
+        "name": "Brasillo Perfume",
+        "category": "SmellGood",
+        "brand": "Brasillo",
+        "price": 1249.99,
+        "stock": 50,
+        "description": "Smell good, feels good!",
+        "image": "/api/imag/perfume.webp"
+    }
+]   
