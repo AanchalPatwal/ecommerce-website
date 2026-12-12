@@ -61,6 +61,76 @@
   <!-- --------------------Header section end------------------------- -->
 
 
+  <!-- ------------------Contact section start----------------- -->
+  <div class="contact-section">
+    <div class="container">
+      <h2 class="section-common--heading">Contact Us</h2>
+      <p class="section-common--subheading">Get in touch with us. We are always here to help you.</p>
+    </div>
+
+    <div class="container grid grid-two--cols">
+      <div class="contact-detail">
+        <form action="https://formspree.io/f/xqpkrvpr" method="POST">        <!-- we use formspree for direct message send in our mail.    I used Tashu's mail id here -->
+          <div class="grid grid-two--cols">
+            <div class="mb-3">
+              <label for="fullname">Full Name</label> 
+              <input
+                type="text" 
+                name="fullname" 
+                id="fullname" 
+                required
+                autocomplete="off"
+                placeholder="Enter Full Name"
+              />
+            </div>
+
+            <div class="mb-3">
+              <label for="email">Email Address</label>
+              <input 
+                type="text" 
+                name="email"
+                id="email"
+                required
+                autocomplete="off"
+                placeholder="abc@gmail.com"
+              />
+            </div>
+          </div>   
+          <div class="mb-3">
+            <label for="subject">Subject</label>
+            <input 
+              type="text"
+              name="text" 
+              id="text"
+              placeholder="Title of your message">
+          </div>
+                    
+          <div class="mb-3">
+            <label for="message">Message</label>
+            <textarea 
+              name="message" 
+              id="message" 
+              rows="8" 
+              cols="50"
+              placeholder="Please text your experience here">
+            </textarea>
+          </div>
+
+          <div>
+            <button type="submit" class="btn">Send Message</button>
+          </div>
+                            
+        </form>
+      </div>
+
+      <div class="contact-map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d448196.5259033308!2d76.76357470437424!3d28.643684726799833!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b347eb62d%3A0x37205b715389640!2sDelhi!5e0!3m2!1sen!2sin!4v1796999371396!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">Map</iframe>
+      </div>  
+    </div>
+  </div>  
+  <!-- -------------End contact section----------- -->
+
+
   <!-- ----------start footer section----------- --> 
   <footer class="section-footer">
     <div class="footer-container container">
